@@ -4,22 +4,22 @@
 class Muzzle < Formula
   desc "Sandbox for local AI coding agents: containment, credential injection, audit"
   homepage "https://github.com/muzzle-sh/muzzle"
-  version "0.1.6"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
-    url "https://github.com/muzzle-sh/muzzle/releases/download/v0.1.6/muzzle-universal2-apple-darwin.tar.gz"
-    sha256 "8d6ebba288f3c4263853be5290bde592763f4196bace5ed4ff8e86a7aa006148"
+    url "https://github.com/muzzle-sh/muzzle/releases/download/v0.2.0/muzzle-universal2-apple-darwin.tar.gz"
+    sha256 "d1b03163e438ec7a06c4b59f1b2c4002bd0b474bb76edba5f533d85d03481591"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/muzzle-sh/muzzle/releases/download/v0.1.6/muzzle-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "70b83385be664eb1ae29932e29f62586933f7aaf317bde309d5a350138cc9fe6"
+      url "https://github.com/muzzle-sh/muzzle/releases/download/v0.2.0/muzzle-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0a8d3cf58b33d0355d27f14842492fe2f5c2aa8b991bd2e10f6a766c0cbbbf7f"
     end
     on_arm do
-      url "https://github.com/muzzle-sh/muzzle/releases/download/v0.1.6/muzzle-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "98abcf8bdc0163483974b84869974c4a7e46151cf9df46e00ce281fcdbe8b18f"
+      url "https://github.com/muzzle-sh/muzzle/releases/download/v0.2.0/muzzle-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "f3314705718dad02e9e80a6540c4815df6948f4e378fd847f90c4e6e20304643"
     end
   end
 
